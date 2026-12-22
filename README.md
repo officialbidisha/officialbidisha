@@ -16,7 +16,7 @@ I'm a **Senior Member of Technical Staff at Salesforce** in Bengaluru, India. I 
 
 ## Impact
 
-| | |
+| Result | How |
 |:--|:--|
 | **60 days to 5** | Five production agent workflows that turned a manual enterprise access process into self-serve. *Salesforce* |
 | **150+ people, 8 teams** | Use a Slack agent whose privileged actions run under the requester's own permissions, behind human approval. *Salesforce* |
