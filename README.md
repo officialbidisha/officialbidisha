@@ -19,7 +19,7 @@ permission-aware execution, human approval, and evals that gate every release.
 
 - **6 years of production engineering** in **Java, Python and TypeScript**: enterprise AI agents at **Salesforce**, video playback for **50M+ users** at **Disney+ Hotstar**, regulated lending and forex workflows at **MakeMyTrip**.
 - **Agent infrastructure:** MCP servers and tool contracts, supervisor/specialist orchestration, approval-gated writes, LLM evaluation with must-pass safety cases.
-- **Open source:** merged a feature and a fix in **[Supabase's MCP server](https://github.com/supabase/mcp)** (schema filtering for `generate_typescript_types`; notebook `row_limit` that now matches Studio) and merged work in Google's **[Shaka Player](https://github.com/shaka-project/shaka-player)**; further contributions to **[Supabase](https://github.com/supabase)** (Studio, docs, agent skills).
+- **Open source:** merged a feature and a fix in **[Supabase's MCP server](https://github.com/supabase/mcp)** (schema filtering for `generate_typescript_types`; notebook `row_limit` that now matches Studio) and merged work in Google's **[Shaka Player](https://github.com/shaka-project/shaka-player)**; more pull requests to **[Supabase](https://github.com/supabase)** (Studio, docs, agent skills) are in review.
 - **Side projects you can try:** a deployed agent with real OAuth and durable human approval, and a multilingual router with a fail-closed safety gate.
 
 ---
@@ -88,7 +88,7 @@ A LangGraph agent that diagnoses GitHub issues and proposes fixes, but **never t
 | [compodoc](https://github.com/compodoc/compodoc) | [fix(markdown): add anchor ids to generated headings](https://github.com/compodoc/compodoc/pull/1765) | ![](https://img.shields.io/github/pulls/detail/state/compodoc/compodoc/1765?style=flat-square&label=) |
 | [compodoc](https://github.com/compodoc/compodoc) | [feat(schemas): JSON schema for additional documentation `summary.json`](https://github.com/compodoc/compodoc/pull/1766) | ![](https://img.shields.io/github/pulls/detail/state/compodoc/compodoc/1766?style=flat-square&label=) |
 
-**My own open source:** [Codechef-Notifier-Ext](https://github.com/officialbidisha/Codechef-Notifier-Ext), a notifier for CodeChef users (1 star). Other public repos are featured above.
+**My own open source:** [Codechef-Notifier-Ext](https://github.com/officialbidisha/Codechef-Notifier-Ext), a notifier for CodeChef users (2 stars). Other public repos are featured above.
 
 ---
 
