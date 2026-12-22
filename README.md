@@ -25,17 +25,7 @@ Six years in production engineering, across enterprise AI agents at **Salesforce
 
 An agent that diagnoses GitHub issues and proposes a response, but cannot write to GitHub without passing an independent review and an explicit human approval. **[Try the live demo](https://resolveflow-web-officialbidishas-projects.vercel.app/)**
 
-```mermaid
-flowchart LR
-    A[Gather evidence] --> B{Classify}
-    B -- investigate --> C[Diagnose with citations]
-    B -- deterministic --> E
-    B -- ambiguous or risky --> H([Human])
-    C --> D{Independent review}
-    D -- escalate --> H
-    D -- pass --> E[[Human approval]]
-    E -- approved --> F[Execute as the approver]
-```
+<a href="https://github.com/officialbidisha/ResolveFlow"><img width="640" alt="ResolveFlow" src="https://github.com/user-attachments/assets/c5209dfd-b2a8-420d-8af0-6e8819d0792f"></a>
 
 | Decision | Why |
 |---|---|
@@ -82,11 +72,9 @@ Intent routing for English, Hindi and Bengali, including Hinglish. It abstains w
 
 ## Toolbox
 
-| | |
-|---|---|
-| **Languages** | Java, Python, TypeScript, SQL |
-| **AI** | MCP, LangGraph, LangChain, PyTorch, Hugging Face, Pinecone |
-| **Backend and infrastructure** | Spring Boot, FastAPI, PostgreSQL, AWS, Docker, Kubernetes |
-| **Frontend** | React, Next.js |
+- **Languages:** Java, Python, TypeScript, SQL
+- **AI:** MCP, LangGraph, LangChain, PyTorch, Hugging Face, Pinecone
+- **Backend and infrastructure:** Spring Boot, FastAPI, PostgreSQL, AWS, Docker, Kubernetes
+- **Frontend:** React, Next.js
 
 The best way to reach me is [LinkedIn](https://www.linkedin.com/in/bidisha-das).
