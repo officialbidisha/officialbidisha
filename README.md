@@ -46,7 +46,7 @@ A LangGraph agent that diagnoses GitHub issues and proposes fixes, but **never t
 
 | Project | What it shows |
 |---|---|
-| **[BhashaRoute](https://github.com/officialbidisha/bhasharoute)** | Calibrated intent routing for English, Hindi and Bengali (incl. Hinglish) that **abstains when unsure** and asks before any action with side effects. **87.8% macro-F1 vs 62.0%** for keyword rules on 8,157 human-translated requests; the fail-closed safety gate catches **99.5%** of state-changing requests. Three approaches compared on identical splits, up to a fine-tuned XLM-RoBERTa. `PyTorch` `XLM-RoBERTa` `scikit-learn` `FastAPI` |
+| **[BhashaRoute](https://github.com/officialbidisha/bhasharoute)** | Calibrated intent routing for English, Hindi and Bengali (incl. Hinglish) that **abstains when unsure** and asks before any action with side effects. **90.3% macro-F1 vs 62.0%** for keyword rules on 8,157 human-translated requests; the fail-closed safety gate catches **99.3%** of state-changing requests. Results are for the fine-tuned XLM-RoBERTa, the best of three approaches compared on identical splits. `PyTorch` `XLM-RoBERTa` `scikit-learn` `FastAPI` |
 | **[ai-engineering-harness](https://github.com/officialbidisha/ai-engineering-harness)** | LangGraph `Command`, `interrupt()` and `Send` fan-out at increasing levels of production-readiness: a durable approval service over FastAPI, per-branch failure isolation, prompt-injection fencing and citation validation. |
 | **[Langchain-In-Depth](https://github.com/officialbidisha/Langchain-In-Depth)** | RAG pipelines, tool-calling agents, ReAct loops and guardrails, one concept per script, documented with the real bugs hit and fixed along the way. |
 
