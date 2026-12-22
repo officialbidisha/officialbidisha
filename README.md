@@ -68,15 +68,18 @@ Also: [ai-engineering-harness](https://github.com/officialbidisha/ai-engineering
 
 ## Open source
 
-| Project | Merged contribution |
-|:--|:--|
-| [supabase/mcp](https://github.com/supabase/mcp) | [Schema filtering for `generate_typescript_types`](https://github.com/supabase/mcp/pull/592) |
-| [supabase/mcp](https://github.com/supabase/mcp) | [Notebook `row_limit` aligned with Studio](https://github.com/supabase/mcp/pull/593) |
-| [shaka-player](https://github.com/shaka-project/shaka-player) | [DASH subtitle support for `role` and `kind`](https://github.com/shaka-project/shaka-player/pull/10441) |
-| [shaka-player](https://github.com/shaka-project/shaka-player) | [HLS subtitle role when none is declared](https://github.com/shaka-project/shaka-player/pull/5357) |
-| [astro-weights](https://github.com/astro-weights/astro-weights) | [MCP tool descriptions that state the export limit](https://github.com/astro-weights/astro-weights/pull/139) |
+Fixes and features merged into tools other engineers depend on.
 
-[All merged pull requests](https://github.com/search?q=author%3Aofficialbidisha+is%3Apr+is%3Amerged+-user%3Aofficialbidisha&type=pullrequests) · [In review](https://github.com/search?q=author%3Aofficialbidisha+is%3Apr+is%3Aopen+-user%3Aofficialbidisha&type=pullrequests)
+<a href="https://github.com/search?q=author%3Aofficialbidisha+is%3Apr+is%3Amerged+-user%3Aofficialbidisha&type=pullrequests"><img src="assets/open-source-still.webp" width="100%" alt="Three merged pull requests. supabase/mcp 592: type generation for any schema. supabase/mcp 593: row_limit now applies to queries it silently skipped, 50 rows down to 5. shaka-player 10441: DASH subtitles detected without an explicit role."></a>
+
+| Project | What was wrong | What I changed |
+|:--|:--|:--|
+| **[supabase/mcp](https://github.com/supabase/mcp)**<br>Connects Supabase to AI assistants | Notebook `row_limit` was silently ignored for read-only CTEs and for queries with a `;` inside a string | Made it parse SQL the way Studio does, with no change to the tool contract. [#593](https://github.com/supabase/mcp/pull/593) |
+| **[supabase/mcp](https://github.com/supabase/mcp)** | `generate_typescript_types` could only see the `public` schema | Added an optional `schemas` input; existing calls send the same request as before. [#592](https://github.com/supabase/mcp/pull/592) |
+| **[shaka-player](https://github.com/shaka-project/shaka-player)**<br>Google's DASH and HLS player | Subtitle tracks with no declared role were missed by role-based detection | Added the implied role for HLS, then for DASH, with tests. [#5357](https://github.com/shaka-project/shaka-player/pull/5357), [#10441](https://github.com/shaka-project/shaka-player/pull/10441) |
+| **[astro-weights](https://github.com/astro-weights/astro-weights)**<br>Agent-driven weight edits for open LLMs | Agents hit an export limit the MCP tool descriptions never mentioned | Ran it end to end with Codex, then stated the limit where agents can see it. [#139](https://github.com/astro-weights/astro-weights/pull/139) |
+
+[All merged pull requests](https://github.com/search?q=author%3Aofficialbidisha+is%3Apr+is%3Amerged+-user%3Aofficialbidisha&type=pullrequests) · [In review](https://github.com/search?q=author%3Aofficialbidisha+is%3Apr+is%3Aopen+-user%3Aofficialbidisha&type=pullrequests), including Supabase Studio and agent skills
 
 ## Writing
 
