@@ -1,8 +1,5 @@
 <a href="https://portfolio-bidisha.vercel.app">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp">
-    <img src="assets/hero.webp" width="100%" alt="Bidisha Das, Applied AI at Salesforce. I build the layer that lets AI agents act safely in production. Shown with floating screens of my portfolio, ResolveFlow and Review Coach.">
-  </picture>
+  <img src="assets/hero.svg" width="100%" alt="Bidisha Das, Applied AI at Salesforce. I build the layer that lets AI agents act safely in production. A request moves from model to code checks, waits for human approval, then runs.">
 </a>
 
 <h3 align="center">
@@ -29,7 +26,7 @@ I'm a **Senior Member of Technical Staff at Salesforce** in Bengaluru, India. I 
 
 An agent that diagnoses GitHub issues, but cannot write to GitHub without passing an independent review and an explicit human approval.
 
-<a href="https://resolveflow-web-officialbidishas-projects.vercel.app/?ref=gh-profile"><img src="assets/resolveflow-still.webp" width="100%" alt="ResolveFlow: the issue picker, and the approval screen showing the exact comment that will be posted with Approve and Reject buttons"></a>
+<a href="https://resolveflow-web-officialbidishas-projects.vercel.app/?ref=gh-profile"><img src="assets/resolveflow.png" width="100%" alt="ResolveFlow pending human approval: three review checks passed, the exact comment that will be posted, and Approve and Reject buttons"></a>
 
 | Decision | Why |
 |:--|:--|
@@ -43,13 +40,13 @@ An agent that diagnoses GitHub issues, but cannot write to GitHub without passin
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/officialbidisha/bhasharoute"><img src="assets/bhasharoute-still.webp" width="100%" alt="BhashaRoute abstaining on a Hinglish food order and asking for confirmation. 90.3% macro-F1 on 8,157 test requests; 99.3% of state-changing requests caught."></a>
+<a href="https://github.com/officialbidisha/bhasharoute"><img src="assets/bhasharoute.png" width="100%" alt="BhashaRoute abstaining on a Hinglish food order and asking for confirmation. 90.3% macro-F1 on 8,157 test requests; 99.3% of state-changing requests caught."></a>
 <h3><a href="https://github.com/officialbidisha/bhasharoute">BhashaRoute</a></h3>
 <p>Intent routing for English, Hindi and Bengali, including Hinglish. It abstains when unsure and asks before any action with side effects. Keyword rules score 62.0% on the same test set.</p>
 <p><code>PyTorch</code> <code>XLM-RoBERTa</code> <code>FastAPI</code></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/officialbidisha/leetcode-review-coach"><img src="assets/review-coach-still.webp" width="100%" alt="LeetCode Review Coach popup showing problems due for review, with sample data"></a>
+<a href="https://github.com/officialbidisha/leetcode-review-coach"><img src="assets/review-coach.png" width="100%" alt="LeetCode Review Coach popup showing problems due for review, with sample data"></a>
 <h3><a href="https://github.com/officialbidisha/leetcode-review-coach">LeetCode Review Coach</a></h3>
 <p>A Chrome extension that brings solved problems back on a spaced repetition schedule. Data stays in the browser, with minimal permissions and no server.</p>
 <p><code>JavaScript</code> <code>Manifest V3</code></p>
@@ -70,7 +67,11 @@ Also: [ai-engineering-harness](https://github.com/officialbidisha/ai-engineering
 
 Fixes and features merged into tools other engineers depend on.
 
-<a href="https://github.com/search?q=author%3Aofficialbidisha+is%3Apr+is%3Amerged+-user%3Aofficialbidisha&type=pullrequests"><img src="assets/open-source-still.webp" width="100%" alt="Three merged pull requests. supabase/mcp 592: type generation for any schema. supabase/mcp 593: row_limit now applies to queries it silently skipped, 50 rows down to 5. shaka-player 10441: DASH subtitles detected without an explicit role."></a>
+<p>
+<a href="https://github.com/supabase/mcp/pull/593"><img src="assets/oss-593.png" width="32%" alt="supabase/mcp 593: queries with a limit of 5 returned 50 rows, now they return 5"></a>
+<a href="https://github.com/supabase/mcp/pull/592"><img src="assets/oss-592.png" width="32%" alt="supabase/mcp 592: type generation for any schema, not only public"></a>
+<a href="https://github.com/shaka-project/shaka-player/pull/10441"><img src="assets/oss-10441.png" width="32%" alt="shaka-player 10441: DASH subtitles detected without a role"></a>
+</p>
 
 | Project | What was wrong | What I changed |
 |:--|:--|:--|
