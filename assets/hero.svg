@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,sans-serif">
+<style>
+.t{animation:run 7s ease-in-out infinite}
+@keyframes run{0%{transform:translateX(0)}18%,26%{transform:translateX(230px)}44%,70%{transform:translateX(448px)}88%,100%{transform:translateX(690px)}}
+.w{animation:wait 7s infinite}@keyframes wait{0%,43%{opacity:0}46%,68%{opacity:1}71%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.t{animation:none;transform:translateX(448px)}.w{animation:none}}
+</style>
+<rect width="900" height="320" fill="#fff"/><rect x="1.5" y="1.5" width="897" height="317" fill="none" stroke="#111" stroke-width="3"/>
+<text x="40" y="82" font-size="54" font-weight="900" letter-spacing="-2" fill="#111">Bidisha Das</text>
+<rect x="40" y="100" width="300" height="30" fill="#c6f432"/><text x="50" y="121" font-size="16" font-weight="700" fill="#111">Applied AI at Salesforce</text>
+<text x="40" y="164" font-size="19" fill="#333">I build the layer that lets AI agents act safely in production.</text>
+<path d="M120 235H800" stroke="#111" stroke-width="3" stroke-dasharray="7 7"/>
+<rect x="46" y="206" width="170" height="70" fill="#111"/><rect x="40" y="200" width="170" height="70" fill="#fff" stroke="#111" stroke-width="3"/><text x="125" y="231" text-anchor="middle" font-size="17" font-weight="800" fill="#111">MODEL</text><text x="125" y="253" text-anchor="middle" font-size="12.5" fill="#111">proposes</text><rect x="266" y="206" width="170" height="70" fill="#111"/><rect x="260" y="200" width="170" height="70" fill="#fff" stroke="#111" stroke-width="3"/><text x="345" y="231" text-anchor="middle" font-size="17" font-weight="800" fill="#111">CODE</text><text x="345" y="253" text-anchor="middle" font-size="12.5" fill="#111">checks</text><rect x="486" y="206" width="170" height="70" fill="#111"/><rect x="480" y="200" width="170" height="70" fill="#6d28d9" stroke="#111" stroke-width="3"/><text x="565" y="231" text-anchor="middle" font-size="17" font-weight="800" fill="#fff">HUMAN</text><text x="565" y="253" text-anchor="middle" font-size="12.5" fill="#fff">approves</text><rect x="706" y="206" width="170" height="70" fill="#111"/><rect x="700" y="200" width="170" height="70" fill="#c6f432" stroke="#111" stroke-width="3"/><text x="785" y="231" text-anchor="middle" font-size="17" font-weight="800" fill="#111">ACTION</text><text x="785" y="253" text-anchor="middle" font-size="12.5" fill="#111">runs</text>
+<g class="t"><circle cx="125" cy="192" r="11" fill="#6d28d9" stroke="#111" stroke-width="3"/></g>
+<g class="w"><text x="573" y="296" text-anchor="middle" font-size="13" font-weight="700" fill="#6d28d9">waiting for approval</text></g>
+</svg>
