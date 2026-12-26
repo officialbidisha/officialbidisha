@@ -7,7 +7,7 @@
 
 <h3 align="center">
   <a href="https://portfolio-bidisha.vercel.app">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://resolveflow-web-officialbidishas-projects.vercel.app/">Live demo</a> &nbsp;·&nbsp;
+  <a href="https://resolveflow-web-officialbidishas-projects.vercel.app/?ref=gh-profile">Live demo</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/bidisha-das">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://dev.to/officialbidisha">Writing</a>
 </h3>
@@ -29,7 +29,7 @@ I'm a **Senior Member of Technical Staff at Salesforce** in Bengaluru, India. I 
 
 An agent that diagnoses GitHub issues, but cannot write to GitHub without passing an independent review and an explicit human approval.
 
-<a href="https://resolveflow-web-officialbidishas-projects.vercel.app/"><img src="assets/resolveflow-still.webp" width="100%" alt="ResolveFlow: the issue picker, and the approval screen showing the exact comment that will be posted with Approve and Reject buttons"></a>
+<a href="https://resolveflow-web-officialbidishas-projects.vercel.app/?ref=gh-profile"><img src="assets/resolveflow-still.webp" width="100%" alt="ResolveFlow: the issue picker, and the approval screen showing the exact comment that will be posted with Approve and Reject buttons"></a>
 
 | Decision | Why |
 |:--|:--|
@@ -38,7 +38,7 @@ An agent that diagnoses GitHub issues, but cannot write to GitHub without passin
 | Approval pauses are checkpointed in Postgres | A pending decision survives restarts and separate requests |
 | Writes use the approver's own GitHub token | GitHub's permission model applies, and attribution is verifiable |
 
-**[Try it live](https://resolveflow-web-officialbidishas-projects.vercel.app/)** · **[Read the architecture](https://github.com/officialbidisha/ResolveFlow#architecture)** · `LangGraph` `FastAPI` `PostgreSQL` `Pinecone` `React`
+**[Try it live](https://resolveflow-web-officialbidishas-projects.vercel.app/?ref=gh-profile)** · **[Read the architecture](https://github.com/officialbidisha/ResolveFlow#architecture)** · `LangGraph` `FastAPI` `PostgreSQL` `Pinecone` `React`
 
 <table>
 <tr>
